@@ -1,5 +1,17 @@
 # @betteroffice/rust-crates
 
+## 0.7.2
+
+### Patch Changes
+
+- 50924a8: Floating pictures anchored in a paragraph that spans columns now appear only once per page.
+- f40f837: Justified Latin text in documents saved for Word 2010 or earlier compatibility no longer squeezes word spacing when a line contains a currency symbol such as €, so those lines break where Word breaks them.
+- 1ccb994: A batch edit, accept or reject in a paragraph whose mark holds a tracked formatting change is now refused, and saving an edit session holding such an edit fails with an error, instead of dropping that change.
+- 1ccb994: Text typed into an empty table cell without direct run formatting now saves when its paragraph inherits run formatting from styles or document defaults.
+- 1ccb994: Typing into an empty paragraph whose style sets bold or italic no longer writes a complex-script bold or italic off.
+- ce80d6b: Large workbooks recalculate faster after edits to cells that feed many formulas.
+- 9b5d2fa: Excel charts with no cached or literal data now draw series from local worksheet ranges. Saving leaves these charts free of generated points.
+
 ## 0.7.1
 
 ### Patch Changes

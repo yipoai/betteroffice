@@ -1,5 +1,11 @@
 # @betteroffice/python-xlsx
 
+## 0.4.2
+
+### Patch Changes
+
+- 9b5d2fa: Excel charts with no cached or literal data now draw series from local worksheet ranges. Saving leaves these charts free of generated points.
+
 ## 0.4.1
 
 ### Patch Changes

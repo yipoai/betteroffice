@@ -1,5 +1,21 @@
 # @betteroffice/demo
 
+## 0.0.22
+
+### Patch Changes
+
+- Updated dependencies [50924a8]
+- Updated dependencies [f40f837]
+- Updated dependencies [1ccb994]
+- Updated dependencies [1ccb994]
+- Updated dependencies [9b5d2fa]
+  - @betteroffice/docx@0.7.2
+  - @betteroffice/xlsx@0.7.2
+  - @betteroffice/docx-react@0.7.2
+  - @betteroffice/xlsx-react@0.7.2
+  - @betteroffice/pptx@0.7.2
+  - @betteroffice/pptx-react@0.7.2
+
 ## 0.0.21
 
 ### Patch Changes

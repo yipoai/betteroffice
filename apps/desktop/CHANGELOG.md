@@ -1,5 +1,24 @@
 # @betteroffice/desktop
 
+## 0.1.14
+
+### Patch Changes
+
+- Updated dependencies [50924a8]
+- Updated dependencies [f40f837]
+- Updated dependencies [1ccb994]
+- Updated dependencies [1ccb994]
+- Updated dependencies [9b5d2fa]
+  - @betteroffice/docx@0.7.2
+  - @betteroffice/xlsx@0.7.2
+  - @betteroffice/docx-react@0.7.2
+  - @betteroffice/xlsx-react@0.7.2
+  - @betteroffice/docx-i18n@0.7.2
+  - @betteroffice/xlsx-i18n@0.7.2
+  - @betteroffice/pptx@0.7.2
+  - @betteroffice/pptx-react@0.7.2
+  - @betteroffice/pptx-i18n@0.7.2
+
 ## 0.1.13
 
 ### Patch Changes

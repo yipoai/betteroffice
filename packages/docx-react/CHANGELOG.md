@@ -1,5 +1,16 @@
 # @betteroffice/docx-react
 
+## 0.7.2
+
+### Patch Changes
+
+- Updated dependencies [50924a8]
+- Updated dependencies [f40f837]
+- Updated dependencies [1ccb994]
+- Updated dependencies [1ccb994]
+  - @betteroffice/docx@0.7.2
+  - @betteroffice/docx-i18n@0.7.2
+
 ## 0.7.1
 
 ### Patch Changes

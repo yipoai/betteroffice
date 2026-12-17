@@ -1,5 +1,13 @@
 # @betteroffice/docx-native
 
+## 0.7.2
+
+### Patch Changes
+
+- 50924a8: Floating pictures anchored in a paragraph that spans columns now appear only once per page.
+- f40f837: Justified Latin text in documents saved for Word 2010 or earlier compatibility no longer squeezes word spacing when a line contains a currency symbol such as €, so those lines break where Word breaks them.
+- 1ccb994: Typing into an empty paragraph whose style sets bold or italic no longer writes a complex-script bold or italic off.
+
 ## 0.7.1
 
 ### Patch Changes
